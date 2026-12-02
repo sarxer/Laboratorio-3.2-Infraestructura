@@ -273,6 +273,7 @@ En Database Actions, ingresa con ECORED y ejecuta:
 SELECT * FROM empresas;
 SELECT * FROM materiales;
 ```
+<img width="1912" height="828" alt="image" src="https://github.com/user-attachments/assets/4e96e303-cda3-4db6-b38b-b434fd9c331c" />
 
 Comprueba la relación entre ambas tablas:
 
