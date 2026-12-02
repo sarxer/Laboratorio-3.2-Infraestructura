@@ -210,6 +210,7 @@ DB_DSN=REEMPLAZAR_CON_CADENA_TLS
 ```
 
 Pega el descriptor TLS completo en una sola línea y sin comillas externas. Usa la contraseña del usuario ECORED, no la de ADMIN. No publiques `.env` ni lo muestres en el video.
+<img width="1837" height="281" alt="image" src="https://github.com/user-attachments/assets/e1e13f98-6814-4ed3-9f8f-813863f67a7e" />
 
 ## Fase 4. Ejecutar y probar desde VS Code
 
