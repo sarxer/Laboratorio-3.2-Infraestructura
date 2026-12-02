@@ -282,8 +282,10 @@ SELECT e.nombre, m.tipo_material, m.cantidad, m.unidad
 FROM empresas e
 JOIN materiales m ON e.id_empresa = m.id_empresa;
 ```
+<img width="1913" height="910" alt="image" src="https://github.com/user-attachments/assets/320511f7-c2f5-4b1a-bb9f-8aa29d50ccdd" />
 
 Detén el backend con `Ctrl+C`.
+
 
 ## Fase 5. Construir y ejecutar el contenedor Docker
 
