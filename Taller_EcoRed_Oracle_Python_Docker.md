@@ -322,12 +322,16 @@ En **Images** comprueba que aparezca `ecored-oracle:v1`.
 ```powershell
 docker run -d --name ecored-container -p 127.0.0.1:8080:5000 --env-file .env ecored-oracle:v1
 ```
+<img width="1917" height="443" alt="image" src="https://github.com/user-attachments/assets/8bdbb5c7-8b08-429b-a605-e838684ed174" />
 
 `-p` conecta el puerto 8080 local con el 5000 del contenedor. `--env-file` proporciona las variables de conexión sin incorporarlas a la imagen. En Docker Desktop selecciona **Containers** y comprueba el estado del contenedor.
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/7d54d72a-49ab-49f0-bb0b-11b56bc42571" />
 
 ### Paso 5.4. Probar la aplicación
 
 Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los registros existentes y registra otra empresa y otro material. Verifica los nuevos datos en Oracle con las consultas del paso 4.5.
+<img width="1916" height="1078" alt="image" src="https://github.com/user-attachments/assets/b9aeea2a-1fb7-4393-a2fe-efdd8db73fef" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/6b43edb5-4a47-41df-a08e-fb6cb459fac8" />
 
 ### Paso 5.5. Comprobar la persistencia de los datos
 
@@ -335,6 +339,7 @@ Abre http://localhost:8080. Ingresa con el acceso simulado, comprueba los regist
 docker stop ecored-container
 docker start ecored-container
 ```
+<img width="1506" height="225" alt="image" src="https://github.com/user-attachments/assets/ddda831f-3d18-46a9-90ec-3ab44b29e5f3" />
 
 Vuelve a abrir http://localhost:8080 y comprueba que los registros continúan disponibles.
 
