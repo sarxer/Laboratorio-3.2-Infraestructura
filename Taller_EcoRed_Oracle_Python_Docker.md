@@ -248,6 +248,7 @@ Abre http://localhost:5000, utiliza el acceso simulado y registra:
 | Sector | Reciclaje |
 
 Pulsa **Guardar empresa**.
+<img width="1902" height="1015" alt="image" src="https://github.com/user-attachments/assets/82dc6866-b659-4c55-a004-5f319b674431" />
 
 ### Paso 4.4. Registrar un material
 
@@ -262,6 +263,7 @@ En Materiales registra:
 | Ubicación | Bodega principal |
 
 Pulsa **Guardar publicación**.
+<img width="1910" height="918" alt="image" src="https://github.com/user-attachments/assets/a5746492-c32e-4c66-af2c-aeb3a933299e" />
 
 ### Paso 4.5. Verificar la información en Oracle
 
